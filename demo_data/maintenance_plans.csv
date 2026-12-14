@@ -1,0 +1,151 @@
+plan_id,transformer_id,priority,action,reason,suggested_timeframe,status,reviewed_by,updated_at,source_kind
+DEMO-PLAN-0001,DEMO-TX-0011,High,Engineer inspection and review of fault evidence,Model contributor: Peak loading (159),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0002,DEMO-TX-0055,High,Engineer inspection and review of fault evidence,Model contributor: Poor recorded condition (1),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0003,DEMO-TX-0131,High,Engineer inspection and review of fault evidence,Model contributor: Poor recorded condition (1),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0004,DEMO-TX-0108,High,Engineer inspection and review of fault evidence,Model contributor: Peak loading (160),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0005,DEMO-TX-0087,High,Engineer inspection and review of fault evidence,Model contributor: Age (27),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0006,DEMO-TX-0023,High,Engineer inspection and review of fault evidence,Model contributor: Peak loading (156),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0007,DEMO-TX-0099,High,Engineer inspection and review of fault evidence,Model contributor: Age (26),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0008,DEMO-TX-0143,High,Engineer inspection and review of fault evidence,Model contributor: Age (24),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0009,DEMO-TX-0068,High,Engineer inspection and review of fault evidence,Model contributor: Peak loading (154),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0010,DEMO-TX-0106,High,Engineer inspection and review of fault evidence,Model contributor: Poor recorded condition (1),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0011,DEMO-TX-0101,High,Engineer inspection and review of fault evidence,Model contributor: Oil leak notes (4),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0012,DEMO-TX-0063,High,Engineer inspection and review of fault evidence,Model contributor: Peak loading (155),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0013,DEMO-TX-0093,High,Engineer inspection and review of fault evidence,Model contributor: Peak loading (160),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0014,DEMO-TX-0088,High,Engineer inspection and review of fault evidence,Model contributor: Age (28),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0015,DEMO-TX-0114,High,Engineer inspection and review of fault evidence,Model contributor: Poor recorded condition (1),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0016,DEMO-TX-0083,High,Engineer inspection and review of fault evidence,Model contributor: Poor recorded condition (1),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0017,DEMO-TX-0016,High,Engineer inspection and review of fault evidence,Model contributor: Poor recorded condition (1),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0018,DEMO-TX-0125,High,Engineer inspection and review of fault evidence,Model contributor: Peak loading (157),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0019,DEMO-TX-0052,High,Engineer inspection and review of fault evidence,Model contributor: Poor recorded condition (1),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0020,DEMO-TX-0073,High,Engineer inspection and review of fault evidence,Model contributor: Poor recorded condition (1),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0021,DEMO-TX-0010,High,Engineer inspection and review of fault evidence,Model contributor: Age (29),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0022,DEMO-TX-0035,High,Engineer inspection and review of fault evidence,Model contributor: Age (25),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0023,DEMO-TX-0053,High,Engineer inspection and review of fault evidence,Model contributor: Age (29),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0024,DEMO-TX-0089,High,Engineer inspection and review of fault evidence,Model contributor: Poor recorded condition (1),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0025,DEMO-TX-0030,High,Engineer inspection and review of fault evidence,Model contributor: Poor recorded condition (1),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0026,DEMO-TX-0038,High,Engineer inspection and review of fault evidence,Model contributor: Peak loading (156),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0027,DEMO-TX-0050,High,Engineer inspection and review of fault evidence,Model contributor: Peak loading (165),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0028,DEMO-TX-0005,High,Engineer inspection and review of fault evidence,Model contributor: Age (25),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0029,DEMO-TX-0054,High,Engineer inspection and review of fault evidence,Model contributor: Poor recorded condition (1),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0030,DEMO-TX-0119,High,Engineer inspection and review of fault evidence,Model contributor: Age (29),Within 7 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0031,DEMO-TX-0056,Medium,Review loading and maintenance history,Model contributor: Oil leak notes (3),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0032,DEMO-TX-0018,Medium,Review loading and maintenance history,Model contributor: Poor recorded condition (1),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0033,DEMO-TX-0092,Medium,Review loading and maintenance history,Model contributor: Oil leak notes (2),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0034,DEMO-TX-0079,Medium,Review loading and maintenance history,Model contributor: Age (23),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0035,DEMO-TX-0067,Medium,Review loading and maintenance history,Model contributor: Age (26),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0036,DEMO-TX-0043,Medium,Review loading and maintenance history,Model contributor: Peak loading (155),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0037,DEMO-TX-0094,Medium,Review loading and maintenance history,Model contributor: Poor recorded condition (1),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0038,DEMO-TX-0070,Medium,Review loading and maintenance history,Model contributor: Peak loading (156),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0039,DEMO-TX-0081,Medium,Review loading and maintenance history,Model contributor: Age (27),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0040,DEMO-TX-0034,Medium,Review loading and maintenance history,Model contributor: Age (27),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0041,DEMO-TX-0064,Medium,Review loading and maintenance history,Model contributor: Age (24),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0042,DEMO-TX-0044,Medium,Review loading and maintenance history,Model contributor: Age (28),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0043,DEMO-TX-0115,Medium,Review loading and maintenance history,Model contributor: Poor recorded condition (1),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0044,DEMO-TX-0144,Medium,Review loading and maintenance history,Model contributor: Age (28),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0045,DEMO-TX-0065,Medium,Review loading and maintenance history,Model contributor: Corrective work (0),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0046,DEMO-TX-0096,Medium,Review loading and maintenance history,Model contributor: Oil leak notes (3),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0047,DEMO-TX-0047,Medium,Review loading and maintenance history,Model contributor: Age (26),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0048,DEMO-TX-0014,Medium,Review loading and maintenance history,Model contributor: Age (23),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0049,DEMO-TX-0145,Medium,Review loading and maintenance history,Model contributor: Oil leak notes (2),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0050,DEMO-TX-0069,Medium,Review loading and maintenance history,Model contributor: Age (21),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0051,DEMO-TX-0033,Medium,Review loading and maintenance history,Model contributor: Poor recorded condition (1),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0052,DEMO-TX-0124,Medium,Verify missing records; consider field inspection,Model contributor: Age (27),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0053,DEMO-TX-0105,Medium,Review loading and maintenance history,Model contributor: Peak loading (159),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0054,DEMO-TX-0013,Medium,Review loading and maintenance history,Model contributor: Age (26),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0055,DEMO-TX-0098,Medium,Review loading and maintenance history,Model contributor: Age (27),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0056,DEMO-TX-0117,Medium,Review loading and maintenance history,Model contributor: Oil leak notes (3),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0057,DEMO-TX-0078,Medium,Verify missing records; consider field inspection,Model contributor: Age (29),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0058,DEMO-TX-0039,Medium,Review loading and maintenance history,Model contributor: Oil leak notes (3),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0059,DEMO-TX-0031,Medium,Review loading and maintenance history,Model contributor: Corrective work (0),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0060,DEMO-TX-0060,Medium,Review loading and maintenance history,Model contributor: Corrective work (0),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0061,DEMO-TX-0146,Medium,Verify missing records; consider field inspection,Model contributor: Age (28),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0062,DEMO-TX-0140,Medium,Review loading and maintenance history,Model contributor: Age (25),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0063,DEMO-TX-0097,Medium,Review loading and maintenance history,Model contributor: Poor recorded condition (1),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0064,DEMO-TX-0104,Medium,Review loading and maintenance history,Model contributor: Peak loading (136),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0065,DEMO-TX-0123,Medium,Review loading and maintenance history,Model contributor: Peak loading (151),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0066,DEMO-TX-0080,Medium,Verify missing records; consider field inspection,Model contributor: Age (26),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0067,DEMO-TX-0036,Medium,Review loading and maintenance history,Model contributor: Age (29),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0068,DEMO-TX-0082,Medium,Review loading and maintenance history,Model contributor: Age (27),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0069,DEMO-TX-0135,Medium,Review loading and maintenance history,Model contributor: Age (23),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0070,DEMO-TX-0019,Medium,Review loading and maintenance history,Model contributor: Maintenance frequency (7),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0071,DEMO-TX-0142,Medium,Review loading and maintenance history,Model contributor: Age (20),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0072,DEMO-TX-0111,Medium,Review loading and maintenance history,Model contributor: Oil leak notes (3),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0073,DEMO-TX-0095,Medium,Verify missing records; consider field inspection,Model contributor: Peak loading (138),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0074,DEMO-TX-0015,Medium,Review loading and maintenance history,Model contributor: Age (24),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0075,DEMO-TX-0066,Medium,Review loading and maintenance history,Model contributor: Age (28),Within 30 days,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0076,DEMO-TX-0149,Low,Continue routine review,Model contributor: Oil leak notes (3),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0077,DEMO-TX-0116,Low,Continue routine review,Model contributor: Age (28),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0078,DEMO-TX-0071,Low,Continue routine review,Model contributor: Oil leak notes (2),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0079,DEMO-TX-0049,Low,Continue routine review,Model contributor: Peak loading (151),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0080,DEMO-TX-0120,Low,Continue routine review,Model contributor: Peak loading (139),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0081,DEMO-TX-0137,Low,Continue routine review,Model contributor: Oil leak notes (3),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0082,DEMO-TX-0074,Low,Continue routine review,Model contributor: Age (21),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0083,DEMO-TX-0046,Low,Continue routine review,Model contributor: Age (25),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0084,DEMO-TX-0026,Low,Verify missing records; consider field inspection,Model contributor: Peak loading (153),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0085,DEMO-TX-0006,Low,Continue routine review,Model contributor: Oil leak notes (2),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0086,DEMO-TX-0121,Low,Continue routine review,Model contributor: Maintenance frequency (9),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0087,DEMO-TX-0113,Low,Continue routine review,Model contributor: Poor recorded condition (1),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0088,DEMO-TX-0084,Low,Continue routine review,Model contributor: Oil leak notes (2),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0089,DEMO-TX-0132,Low,Continue routine review,Model contributor: Peak loading (141),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0090,DEMO-TX-0107,Low,Continue routine review,Model contributor: Age (22),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0091,DEMO-TX-0133,Low,Continue routine review,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0092,DEMO-TX-0110,Low,Continue routine review,Model contributor: Poor recorded condition (1),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0093,DEMO-TX-0042,Low,Continue routine review,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0094,DEMO-TX-0017,Low,Continue routine review,Model contributor: Peak loading (148),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0095,DEMO-TX-0058,Low,Continue routine review,Model contributor: Oil leak notes (2),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0096,DEMO-TX-0130,Low,Continue routine review,Model contributor: Fair recorded condition (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0097,DEMO-TX-0129,Low,Verify missing records; consider field inspection,Model contributor: Poor recorded condition (1),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0098,DEMO-TX-0122,Low,Continue routine review,Model contributor: Peak loading (153),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0099,DEMO-TX-0090,Low,Continue routine review,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0100,DEMO-TX-0037,Low,Continue routine review,Model contributor: Age (18),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0101,DEMO-TX-0128,Low,Verify missing records; consider field inspection,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0102,DEMO-TX-0112,Low,Continue routine review,Model contributor: Peak loading (148),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0103,DEMO-TX-0041,Low,Verify missing records; consider field inspection,Model contributor: Peak loading (146),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0104,DEMO-TX-0091,Low,Continue routine review,Model contributor: Peak loading (132),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0105,DEMO-TX-0003,Low,Continue routine review,Model contributor: Peak loading (135),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0106,DEMO-TX-0022,Low,Continue routine review,Model contributor: Oil leak notes (2),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0107,DEMO-TX-0009,Low,Continue routine review,Model contributor: Peak loading (137),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0108,DEMO-TX-0004,Low,Continue routine review,Model contributor: Age (21),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0109,DEMO-TX-0008,Low,Continue routine review,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0110,DEMO-TX-0138,Low,Continue routine review,Model contributor: Age (19),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0111,DEMO-TX-0045,Low,Continue routine review,Model contributor: Oil leak notes (3),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0112,DEMO-TX-0027,Low,Continue routine review,Model contributor: Age (28),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0113,DEMO-TX-0075,Low,Verify missing records; consider field inspection,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0114,DEMO-TX-0134,Low,Continue routine review,Model contributor: Oil leak notes (2),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0115,DEMO-TX-0020,Low,Continue routine review,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0116,DEMO-TX-0051,Low,Continue routine review,Model contributor: Fair recorded condition (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0117,DEMO-TX-0072,Low,Continue routine review,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0118,DEMO-TX-0048,Low,Continue routine review,Model contributor: Age (24),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0119,DEMO-TX-0086,Low,Verify missing records; consider field inspection,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0120,DEMO-TX-0127,Low,Continue routine review,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0121,DEMO-TX-0025,Low,Continue routine review,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0122,DEMO-TX-0150,Low,Continue routine review,Model contributor: Age (18),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0123,DEMO-TX-0077,Low,Continue routine review,Model contributor: Age (21),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0124,DEMO-TX-0103,Low,Continue routine review,Model contributor: Fair recorded condition (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0125,DEMO-TX-0007,Low,Continue routine review,Model contributor: Oil leak notes (2),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0126,DEMO-TX-0109,Low,Continue routine review,Model contributor: Peak loading (132),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0127,DEMO-TX-0028,Low,Continue routine review,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0128,DEMO-TX-0118,Low,Continue routine review,Model contributor: Oil leak notes (2),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0129,DEMO-TX-0062,Low,Continue routine review,Model contributor: Peak loading (130),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0130,DEMO-TX-0076,Low,Continue routine review,Model contributor: Fair recorded condition (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0131,DEMO-TX-0059,Low,Continue routine review,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0132,DEMO-TX-0148,Low,Continue routine review,Model contributor: Peak loading (140),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0133,DEMO-TX-0029,Low,Continue routine review,Model contributor: Age (23),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0134,DEMO-TX-0085,Low,Continue routine review,Model contributor: Maintenance frequency (5),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0135,DEMO-TX-0061,Low,Verify missing records; consider field inspection,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0136,DEMO-TX-0136,Low,Continue routine review,Model contributor: Peak loading (130),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0137,DEMO-TX-0139,Low,Continue routine review,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0138,DEMO-TX-0032,Low,Verify missing records; consider field inspection,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0139,DEMO-TX-0147,Low,Continue routine review,Model contributor: Oil leak notes (2),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0140,DEMO-TX-0126,Low,Continue routine review,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0141,DEMO-TX-0001,Low,Continue routine review,Model contributor: Fair recorded condition (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0142,DEMO-TX-0002,Low,Continue routine review,Model contributor: Maintenance frequency (7),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0143,DEMO-TX-0141,Low,Continue routine review,Model contributor: Fair recorded condition (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0144,DEMO-TX-0100,Low,Continue routine review,Model contributor: Maintenance frequency (8),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0145,DEMO-TX-0102,Low,Continue routine review,Model contributor: Maintenance frequency (8),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0146,DEMO-TX-0021,Low,Verify missing records; consider field inspection,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0147,DEMO-TX-0057,Low,Verify missing records; consider field inspection,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0148,DEMO-TX-0012,Low,Verify missing records; consider field inspection,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0149,DEMO-TX-0024,Low,Verify missing records; consider field inspection,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA
+DEMO-PLAN-0150,DEMO-TX-0040,Low,Continue routine review,Model contributor: Corrective work (0),Next routine cycle,Pending,,2026-06-01,SYNTHETIC_DEMO_DATA

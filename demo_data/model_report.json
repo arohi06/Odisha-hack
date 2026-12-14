@@ -1,0 +1,45 @@
+{
+  "label": "SYNTHETIC DEMO METRICS \u2014 NOT REAL-WORLD OR PS04 PERFORMANCE",
+  "model_version": "demo-csv-v1",
+  "as_of": "2026-06-01",
+  "training_assets": 112,
+  "validation_assets": 38,
+  "comparison": {
+    "prior_rate_baseline": {
+      "average_precision": 0.3158,
+      "precision_at_20": 0.35,
+      "recall_at_50": 1.0,
+      "roc_auc": 0.5
+    },
+    "logistic_regression": {
+      "average_precision": 0.5788,
+      "precision_at_20": 0.35,
+      "recall_at_50": 1.0,
+      "roc_auc": 0.641
+    }
+  },
+  "selected": "logistic_regression",
+  "limitations": [
+    "Synthetic labels and records are fictional",
+    "Ranking scores are not calibrated failure probabilities",
+    "Holdout validates pipeline mechanics only"
+  ],
+  "eda": {
+    "source_kind": "synthetic",
+    "transformer_count": 150,
+    "loading_record_count": 900,
+    "maintenance_record_count": 640,
+    "maintenance_categories": {
+      "Preventive": 375,
+      "Corrective": 175,
+      "Fault": 90
+    },
+    "regions": {
+      "Coastal North": 39,
+      "Central Plains": 42,
+      "Western Hills": 30,
+      "Southern Grid": 39
+    }
+  },
+  "source_kind": "synthetic"
+}
